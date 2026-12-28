@@ -6,6 +6,16 @@ Software Engineer building **serverless applications and AI agents on AWS**, wit
 
 My current focus is on **agents that can pay for the data they need**, with spending limits, wallet custody, and access control enforced outside the model.
 
+### Currently at
+
+<table>
+  <tr>
+    <td align="center"><a href="https://compass.uol"><img src="logo-air-compass-uol.png" width="90" alt="AI/R Compass UOL"></a><br><b>AI/R Compass UOL</b></td>
+    <td align="center"><img src="logo-ceia.png" width="90" alt="CEIA"><br><b>CEIA</b></td>
+    <td align="center"><a href="https://www.ifg.edu.br"><img src="logo-ifg.png" width="90" alt="Instituto Federal de Goiás"></a><br><b>IFG</b></td>
+  </tr>
+</table>
+
 ### Areas of Expertise
 
 - **AI & Agentic Systems** — AI agents with Strands, Amazon Bedrock, AgentCore Runtime, and tool use
