@@ -9,9 +9,9 @@ My current focus is on **agents that can pay for the data they need**, with spen
 ### Currently at
 
 <p>
-  <a href="https://compass.uol"><img src="logo-air-compass-uol.png" width="90" alt="AI/R Compass UOL"></a>&nbsp;&nbsp;&nbsp;
-  <img src="logo-ceia.png" width="90" alt="CEIA">&nbsp;&nbsp;&nbsp;
-  <a href="https://www.ifg.edu.br"><img src="logo-ifg.png" width="90" alt="Instituto Federal de Goiás"></a>
+  <a href="https://compass.uol"><img src="logo-air-compass-uol_1.png" width="90" alt="AI/R Compass UOL"></a>&nbsp;&nbsp;&nbsp;
+  <img src="logo-ceia_1.png" width="90" alt="CEIA">&nbsp;&nbsp;&nbsp;
+  <a href="https://www.ifg.edu.br"><img src="logo-ifg_1.png" width="90" alt="Instituto Federal de Goiás"></a>
 </p>
 
 ### Areas of Expertise
